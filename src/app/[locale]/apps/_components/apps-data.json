@@ -354,6 +354,25 @@
       }
     },
     {
+      "id": "helmswap",
+      "name": "HelmSwap",
+      "description": "Non-custodial swap terminal on Ink. Live quotes with the fee shown up front. You sign every swap in your own wallet. Guides and an FAQ explain each step.",
+      "imageUrl": "/featured-apps/icons/helmswap.webp",
+      "category": ["DeFi"],
+      "network": "Mainnet",
+      "tags": ["dex", "tokens", "tools"],
+      "links": {
+        "mainnetWebsite": "https://helmswap.com/guides/swap-on-ink",
+        "testnetWebsite": "https://helmswap.com/guides/swap-on-ink",
+        "x": "",
+        "discord": "",
+        "telegram": "https://t.me/helmswap",
+        "github": "https://github.com/gambrelcolby63/helmswap-sdk",
+        "farcaster": "",
+        "smartContractUrl": ""
+      }
+    },
+    {
       "id": "hypernative",
       "name": "Hypernative",
       "description": "Hypernative stops web3 threats before they do any damage with the most accurate real-time advanced warning system and connection to automated onchain actions.",
