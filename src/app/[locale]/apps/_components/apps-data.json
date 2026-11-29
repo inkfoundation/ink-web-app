@@ -38,6 +38,25 @@
       }
     },
     {
+      "id": "airdropsender.com",
+      "name": "AirdropSender.com",
+      "description": "Non-custodial multisender: send ETH or any ERC-20 token to thousands of wallets on Ink in a few transactions you sign yourself.",
+      "imageUrl": "/featured-apps/icons/airdropsender.com.webp",
+      "category": ["Infra"],
+      "network": "Mainnet",
+      "tags": ["tools", "tokens"],
+      "links": {
+        "mainnetWebsite": "https://evm.airdropsender.com/ink",
+        "testnetWebsite": "https://evm.airdropsender.com/ink",
+        "x": "https://x.com/airdrop_sender",
+        "discord": "",
+        "telegram": "https://t.me/AirdropSender_support",
+        "github": "",
+        "farcaster": "",
+        "smartContractUrl": "https://explorer.inkonchain.com/address/0x3B9E2482A1Ca06898447C31Be8B88B9F91D87616"
+      }
+    },
+    {
       "id": "arkada",
       "name": "Arkada",
       "description": "#1 WEB3 community engagement infrastructure. Level up your reputation, complete quests, and unlock exclusive rewards with blockchain protocols.",
