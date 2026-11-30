@@ -34,7 +34,7 @@
     "@types/react-dom": "19.3.0",
     "@walletconnect/ethereum-provider": "2.26.0",
     "class-variance-authority": "0.7.1",
-    "cookies-next": "4.2.1",
+    "cookies-next": "6.1.1",
     "ethers": "6.17.0",
     "framer-motion": "12.0.0-alpha.1",
     "jose": "5.9.6",
