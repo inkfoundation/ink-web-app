@@ -99,6 +99,14 @@ updates:
       # `.nvmrc`, the Dockerfile and CI, and is bumped by hand as one change.
       - dependency-name: "@types/node"
         update-types: ["version-update:semver-major"]
+      # viem >= 2.55.4 throws on `parseUnits("")`, which the Relay `SwapWidget`
+      # calls whenever the amount field is empty. That crashes the bridge page
+      # at runtime (see the note in `src/components/RelayKitUI/RelayKitUI.tsx`)
+      # while the build and the smoke test stay green, so the bump must not be
+      # offered. Remove this entry once relay-kit-ui guards the empty amount
+      # (relayprotocol/relay-kit#1159) or the widget is patched locally.
+      - dependency-name: "viem"
+        versions: [">=2.55.4"]
 
   # ---------------------------------------------------------------------------
   # GitHub Actions
