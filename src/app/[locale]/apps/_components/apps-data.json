@@ -451,7 +451,7 @@
       "id": "kraken",
       "name": "Kraken",
       "description": "Kraken is your bridge to the world of crypto. Spot, Futures, Margin, NFTs, Staking & OTC Buy, sell, trade, earn, explore and learn.",
-      "imageUrl": "https://cdn.sanity.io/images/51n36hrp/facade/a925939f448a3a410f4f32334165623ad4cccba1-512x512.svg",
+      "imageUrl": "https://assets-cms.kraken.com/images/51n36hrp/facade/a925939f448a3a410f4f32334165623ad4cccba1-512x512.svg",
       "category": ["On-ramps"],
       "network": "Mainnet",
       "tags": ["funding"],
