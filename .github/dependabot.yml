@@ -49,15 +49,6 @@ updates:
       relay:
         patterns: ["@relayprotocol/*"]
         update-types: ["minor", "patch"]
-      three:
-        patterns:
-          - "three"
-          - "@types/three"
-          - "@react-three/*"
-          - "postprocessing"
-          - "maath"
-          - "leva"
-        update-types: ["minor", "patch"]
       forms:
         patterns: ["react-hook-form", "@hookform/*", "zod"]
         update-types: ["minor", "patch"]

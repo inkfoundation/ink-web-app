@@ -7,7 +7,6 @@ import { env } from "@/env";
 const withNextIntl = createNextIntlPlugin();
 
 const nextConfig: NextConfig = {
-  transpilePackages: ["three"],
   images: {
     unoptimized: true,
   },

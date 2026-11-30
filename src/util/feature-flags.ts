@@ -3,7 +3,6 @@
  * You can then use `OnlyWithFeatureFlag`
  */
 export const hardcodedFeatureFlags = {
-  morpheus: false,
   experimental: false,
   mainnet: true,
   prefillAppSubmission: false,
