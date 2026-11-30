@@ -185,8 +185,8 @@ importers:
         specifier: ^8.5.31
         version: 8.5.33
       schema-dts:
-        specifier: 1.1.2
-        version: 1.1.2(typescript@5.7.3)
+        specifier: 2.1.0
+        version: 2.1.0
       tailwind-merge:
         specifier: 3.7.1
         version: 3.7.1
@@ -5655,10 +5655,12 @@ packages:
   scheduler@0.28.0:
     resolution: {integrity: sha512-juorfCmIkIw8tT+p5BXSm6PJjQF/ycEYmKyzURCIt/RaZIhL+PulbQ9Yu2z1HdOJDdqDTlxA1+xKBmHXJsczAw==}
 
-  schema-dts@1.1.2:
-    resolution: {integrity: sha512-MpNwH0dZJHinVxk9bT8XUdjKTxMYrA5bLtrrGmFA6PTLwlOKnhi67XoRd6/ty+Djt6ZC0slR57qFhZDNMI6DhQ==}
-    peerDependencies:
-      typescript: '>=4.1.0'
+  schema-dts-lib@1.1.0:
+    resolution: {integrity: sha512-Nx00FDPHDimSENMznVpADeYUJDsqlMiO9wcs2S+giggNTm5+ruNkM4m9z9qCk6xUJT+ThDM3NxxpwfHfFk1G+Q==}
+    engines: {node: '>=14.0.0'}
+
+  schema-dts@2.1.0:
+    resolution: {integrity: sha512-Y/NvOvuJUZwrm+EmNqJF3M+bRufERJs1h5GJPLilUuK5D5b53ttU+XZgIjEFaAVRToh+ib+cQawFmxKC5Jt9ow==}
 
   schema-utils@4.8.5:
     resolution: {integrity: sha512-K1RRP7aTUAY2lGXNzPwjMK6AMMzbETdpF3pTPMEnH/RrpmPx6K1X47/gSebrV+1I9pRcgpwZwqpYBlyZAsliiw==}
@@ -13767,9 +13769,11 @@ snapshots:
 
   scheduler@0.28.0: {}
 
-  schema-dts@1.1.2(typescript@5.7.3):
+  schema-dts-lib@1.1.0: {}
+
+  schema-dts@2.1.0:
     dependencies:
-      typescript: 5.7.3
+      schema-dts-lib: 1.1.0
 
   schema-utils@4.8.5(webpack@5.112.0(postcss@8.5.33)(sharp@0.35.5(@types/node@22.20.5))):
     dependencies:
