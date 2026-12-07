@@ -57,9 +57,15 @@ const apps = appsData.apps
 export const inkApps: InkApp[] = apps;
 export const inkFeaturedApps = inkApps
   .filter((a) =>
-    ["nado", "tydro", "magna", "kraken-wallet", "velodrome", "kraken"].includes(
-      a.id
-    )
+    [
+      "nado",
+      "tydro",
+      "xstocks",
+      "kraken",
+      "magna",
+      "kraken-wallet",
+      "velodrome",
+    ].includes(a.id)
   )
   .sort((a, b) => {
     // For featured apps, sort by order if both have it
