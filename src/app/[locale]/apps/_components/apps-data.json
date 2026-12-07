@@ -463,7 +463,8 @@
         "telegram": "https://t.me/kraken_exchange_official",
         "github": "",
         "farcaster": ""
-      }
+      },
+      "order": 4
     },
     {
       "id": "kraken-wallet",
@@ -1213,6 +1214,26 @@
         "github": "",
         "farcaster": ""
       }
+    },
+    {
+      "id": "xstocks",
+      "name": "xStocks",
+      "description": "Tokenized stocks and ETFs, backed 1:1 by the underlying assets. Hold, trade and use them across DeFi on Ink.",
+      "imageUrl": "/featured-apps/icons/xstocks.webp",
+      "category": ["DeFi"],
+      "network": "Mainnet",
+      "tags": ["tokens"],
+      "links": {
+        "mainnetWebsite": "https://xstocks.fi/",
+        "testnetWebsite": "https://xstocks.fi/",
+        "x": "https://x.com/xStocksFi",
+        "discord": "",
+        "telegram": "",
+        "github": "",
+        "farcaster": "",
+        "smartContractUrl": ""
+      },
+      "order": 3
     },
     {
       "id": "zerion",
