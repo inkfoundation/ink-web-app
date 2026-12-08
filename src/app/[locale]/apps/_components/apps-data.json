@@ -38,6 +38,25 @@
       }
     },
     {
+      "id": "allswap",
+      "name": "AllSwap",
+      "description": "Non-custodial cross-chain crypto swap across 46 blockchains including Ink, with pre-flight address and memo validation, OpenAPI spec, and MCP server support.",
+      "imageUrl": "/featured-apps/icons/allswap.webp",
+      "category": ["DeFi", "Bridge"],
+      "network": "Mainnet",
+      "tags": ["cross-chain", "dex", "tools"],
+      "links": {
+        "mainnetWebsite": "https://allswap.io/",
+        "testnetWebsite": "https://allswap.io/",
+        "x": "https://x.com/allswapio",
+        "discord": "",
+        "telegram": "",
+        "github": "https://github.com/mh185/multichain-memo-address-validator",
+        "farcaster": "",
+        "smartContractUrl": ""
+      }
+    },
+    {
       "id": "arkada",
       "name": "Arkada",
       "description": "#1 WEB3 community engagement infrastructure. Level up your reputation, complete quests, and unlock exclusive rewards with blockchain protocols.",
