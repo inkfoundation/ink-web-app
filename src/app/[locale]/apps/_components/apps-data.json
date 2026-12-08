@@ -1066,6 +1066,25 @@
       }
     },
     {
+      "id": "syndicate",
+      "name": "Syndicate",
+      "description": "Multiasset social trading app, run a syndicate, or back one!",
+      "imageUrl": "/featured-apps/icons/syndicate.webp",
+      "category": ["DeFi", "Social"],
+      "network": "Mainnet",
+      "tags": ["cross-chain", "fun", "tokens"],
+      "links": {
+        "mainnetWebsite": "https://syndicate.trade",
+        "testnetWebsite": "https://syndicate.trade",
+        "x": "https://x.com/winonsyndicate",
+        "discord": "https://discord.gg/KHsKMAcKJ",
+        "telegram": "https://t.me/syndicatedottrade",
+        "github": "",
+        "farcaster": "",
+        "smartContractUrl": ""
+      }
+    },
+    {
       "id": "templars-trade",
       "name": "Templars Trade",
       "description": "Templars Trade is a professional trading terminal built for NADO. It brings trading, copy-trading bots, grid bots, wallet analytics and leaderboard into one interface for active traders",
