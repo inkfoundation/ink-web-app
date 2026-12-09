@@ -354,6 +354,25 @@
       }
     },
     {
+      "id": "helmswap",
+      "name": "HelmSwap",
+      "description": "Swap terminal and API on Ink and 8 other chains. See the route and minimum received, then sign in your own wallet. Non-custodial.",
+      "imageUrl": "/featured-apps/icons/helmswap.webp",
+      "category": ["DeFi"],
+      "network": "Mainnet",
+      "tags": ["dex", "cross-chain", "tools"],
+      "links": {
+        "mainnetWebsite": "https://helmswap.com",
+        "testnetWebsite": "https://helmswap.com",
+        "x": "https://x.com/HelmSwap",
+        "discord": "",
+        "telegram": "https://t.me/HelmSwapBot",
+        "github": "",
+        "farcaster": "",
+        "smartContractUrl": ""
+      }
+    },
+    {
       "id": "hypernative",
       "name": "Hypernative",
       "description": "Hypernative stops web3 threats before they do any damage with the most accurate real-time advanced warning system and connection to automated onchain actions.",
