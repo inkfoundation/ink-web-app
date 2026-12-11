@@ -38,6 +38,25 @@
       }
     },
     {
+      "id": "allswap",
+      "name": "AllSwap",
+      "description": "Non-custodial cross-chain instant swap aggregator supporting Ink and 46+ blockchains without wallet connection or KYC, with built-in address and memo validation.",
+      "imageUrl": "/featured-apps/icons/allswap.webp",
+      "category": ["Bridge"],
+      "network": "Mainnet",
+      "tags": ["dex"],
+      "links": {
+        "mainnetWebsite": "https://allswap.io/",
+        "testnetWebsite": "https://allswap.io/",
+        "x": "",
+        "discord": "",
+        "telegram": "https://t.me/allswapservice",
+        "github": "https://github.com/1138014573/allswap-cli-validator",
+        "farcaster": "",
+        "smartContractUrl": ""
+      }
+    },
+    {
       "id": "arkada",
       "name": "Arkada",
       "description": "#1 WEB3 community engagement infrastructure. Level up your reputation, complete quests, and unlock exclusive rewards with blockchain protocols.",
