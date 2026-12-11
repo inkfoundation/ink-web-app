@@ -676,6 +676,25 @@
       }
     },
     {
+      "id": "nimbus-check-a1",
+      "name": "Nimbus Check A1",
+      "description": "probe short desc",
+      "imageUrl": "/featured-apps/icons/nimbus-check-a1.webp",
+      "category": ["DeFi"],
+      "network": "Mainnet",
+      "tags": ["dex"],
+      "links": {
+        "mainnetWebsite": "https://example.com",
+        "testnetWebsite": "https://example.com",
+        "x": "",
+        "discord": "",
+        "telegram": "",
+        "github": "",
+        "farcaster": "",
+        "smartContractUrl": ""
+      }
+    },
+    {
       "id": "octav.fi",
       "name": "Octav.fi",
       "description": "Octav supports and tracks Ink providing users with accurate portfolio and transaction data.",
