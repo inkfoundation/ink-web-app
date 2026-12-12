@@ -15,7 +15,7 @@
     "generate:featured-apps": "node scripts/featured-apps.js"
   },
   "dependencies": {
-    "@hookform/resolvers": "3.9.1",
+    "@hookform/resolvers": "5.4.0",
     "@inkonchain/ink-kit": "0.9.1-beta.19",
     "@next/third-parties": "16.4.6",
     "@octokit/auth-app": "7.1.3",
